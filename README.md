@@ -53,6 +53,9 @@
 
 ## Getting Started
 
+> **Important Note about `config.json`:** Your saved `TRAINSET` and `CONSISTS` folder paths are stored automatically in a `config.json` file next to `RAIL-S Consist Editor.exe`. If you move the `.exe` to a different folder—or update to a newer version—**move `config.json` along with it** to keep all your saved installations (otherwise you'll just need to re-select them on the next launch).
+
+
 1. Click the **[Download v2.0 for Windows](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest)** button above and download the `.zip` archive.
 2. Extract **`RAIL-S Consist Editor.exe`** (and `README.txt`) into any folder on your PC (for example, `C:\RAIL-S\` or `D:\RAIL-S\`).
 3. Double-click **`RAIL-S Consist Editor.exe`** to launch.
