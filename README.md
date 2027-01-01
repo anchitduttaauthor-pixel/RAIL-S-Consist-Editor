@@ -1,14 +1,22 @@
 <div align="center">
 
-# RAIL-S Consist Editor
+<h1>RAIL-S Consist Editor</h1>
 
 <img src="screenshots/01_rails_icon.png" alt="RAIL-S Consist Editor Logo" width="120" />
 
-**A lightweight, portable Windows utility for creating, editing, validating, and saving Open Rails / MSTS (`.con`) consist files.**
+<p><strong>A lightweight, portable Windows utility for creating, editing, validating, and saving Open Rails / MSTS (<code>.con</code>) consist files.</strong></p>
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows_(.zip)-2563eb?style=for-the-badge&logo=windows)](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11-334155?style=for-the-badge)](#getting-started)
-[![License](https://img.shields.io/badge/License-Freeware-059669?style=for-the-badge)](#copyright--terms)
+<p>
+  <a href="https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Windows_(.zip)-2563eb?style=for-the-badge&logo=windows" alt="Download for Windows" />
+  </a>
+  <a href="#getting-started">
+    <img src="https://img.shields.io/badge/Platform-Windows_10_%2F_11-334155?style=for-the-badge" alt="Platform" />
+  </a>
+  <a href="#copyright--terms">
+    <img src="https://img.shields.io/badge/License-Freeware-059669?style=for-the-badge" alt="License" />
+  </a>
+</p>
 
 </div>
 
@@ -89,3 +97,4 @@ For bug reports, feature requests, or questions, please email:
 
 Copyright © 2026–2027 **Anchit Dutta**. All Rights Reserved.  
 This software is provided *"as is"* for personal, non-commercial use only. Do not modify, reverse-engineer, or redistribute without written permission from the author. The author is not responsible for any accidental changes to your Open Rails or MSTS files.
+
