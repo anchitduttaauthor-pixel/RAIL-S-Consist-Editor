@@ -6,7 +6,7 @@
 
 **A lightweight, portable Windows utility for creating, editing, validating, and saving Open Rails / MSTS (`.con`) consist files.**
 
-[![Download v2.0 for Windows](https://img.shields.io/badge/Download_v2.0-Windows_(.zip)-2563eb?style=for-the-badge&logo=windows)](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest)
+[![Download v2.0 for Windows](https://img.shields.io/badge/Download_v2.0-Windows_(.zip)-2563eb?style=for-the-badge&logo=windows)](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest/download/RAIL-S-Consist-Editor-v2.0.zip)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11-334155?style=for-the-badge)](#getting-started)
 [![License](https://img.shields.io/badge/License-Freeware-059669?style=for-the-badge)](#copyright--terms)
 
@@ -56,7 +56,7 @@
 > **Important Note about `config.json`:** Your saved `TRAINSET` and `CONSISTS` folder paths are stored automatically in a `config.json` file next to `RAIL-S Consist Editor.exe`. If you move the `.exe` to a different folder—or update to a newer version—**move `config.json` along with it** to keep all your saved installations (otherwise you'll just need to re-select them on the next launch).
 
 
-1. Click the **[Download v2.0 for Windows](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest)** button above and download the `.zip` archive.
+1. Click the **[Download v2.0 for Windows](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest/download/RAIL-S-Consist-Editor-v2.0.zip)** button above to download the `.zip` archive directly.
 2. Extract **`RAIL-S Consist Editor.exe`** (and `README.txt`) into any folder on your PC (for example, `C:\RAIL-S\` or `D:\RAIL-S\`).
 3. Double-click **`RAIL-S Consist Editor.exe`** to launch.
 4. On the first launch, accept the Terms of Service and select your Open Rails / MSTS **`TRAINSET`** and **`CONSISTS`** folders (saved automatically in `config.json` next to the `.exe`).
