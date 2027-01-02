@@ -24,13 +24,15 @@
 
 ## Screenshots
 
-| Light Mode | Dark Mode |
-| :---: | :---: |
-| ![Light Mode](screenshots/02_rails_light_mode.png) | ![Dark Mode](screenshots/03_rails_dark_mode.png) |
+| Light Mode 
+| :---: |
+| ![Light Mode](screenshots/02_rails_light_mode.png) 
+| ![Screenshot 5](screenshots/05_screenshot.png)
 
-| Consist Editing | Library & Review |
-| :---: | :---: |
-| ![Screenshot 4](screenshots/04_screenshot.png) | ![Screenshot 5](screenshots/05_screenshot.png) |
+| Dark Mode 
+| :---: |
+| ![Dark Mode](screenshots/03_rails_dark_mode.png) |
+| ![Screenshot 4](screenshots/04_screenshot.png) | 
 
 ---
 
