@@ -7,7 +7,7 @@
 <p><strong>A lightweight, portable Windows utility for creating, editing, validating, and saving Open Rails / MSTS (<code>.con</code>) consist files.</strong></p>
 
 <p>
-  <a href="https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest">
+  <a href="https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/download/v2.0/RAIL-S_Consist_Editor_v2.0.zip">
     <img src="https://img.shields.io/badge/Download-Windows_(.zip)-2563eb?style=for-the-badge&logo=windows" alt="Download for Windows" />
   </a>
   <a href="#getting-started">
