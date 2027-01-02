@@ -10,7 +10,7 @@
   <a href="https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/download/v2.0/RAIL-S_Consist_Editor_v2.0.zip">
     <img src="https://img.shields.io/badge/Download-Windows_(.zip)-2563eb?style=for-the-badge&logo=windows" alt="Download for Windows" />
   </a>
-  <a href="#getting-started">
+  <a href="#supported-os-versions">
     <img src="https://img.shields.io/badge/Platform-Windows_10_%2F_11-334155?style=for-the-badge" alt="Platform" />
   </a>
   <a href="#copyright--terms">
@@ -58,6 +58,12 @@
 - **Safe File Handling:** Creates an automatic `<name>.con.bak` backup before overwriting existing files, saves in **UTF-16 LE with BOM**, and warns before discarding unsaved changes.
 - **Background Scanning & Silent Updates:** Scans `TRAINSET` files in a background thread with a progress bar so the UI stays responsive, and silently checks GitHub Releases for newer versions on startup.
 - **Windows "Open with..." Support:** Open `.con` files directly from File Explorer.
+
+---
+
+## Supported OS Versions:
+
+Windows 10 & 11 (64-bit)
 
 ---
 
