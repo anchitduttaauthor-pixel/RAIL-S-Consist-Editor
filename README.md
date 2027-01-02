@@ -63,15 +63,15 @@
 
 ## Getting Started
 
-1. Click the **[Download for Windows](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/latest)** button above to open the latest release page.
-2. Under **Assets**, click the **`.zip`** file to start the download.
-3. Extract **`RAIL-S Consist Editor.exe`** (and `README.txt`) into any folder on your PC (for example, `C:\RAIL-S\` or `D:\RAIL-S\`).
-4. Double-click **`RAIL-S Consist Editor.exe`** to launch.
-5. On the first launch, accept the Terms of Service and select your Open Rails / MSTS **`TRAINSET`** and **`CONSISTS`** folders (saved automatically in `config.json` next to the `.exe`).
-6. *(Optional)* Right-click the `.exe` and select **Send to → Desktop (create shortcut)** for quick access.
+1. Click the **[Download for Windows](https://github.com/anchitduttaauthor-pixel/RAIL-S-Consist-Editor/releases/download/v2.0/RAIL-S_Consist_Editor_v2.0.zip)** button above to download the latest version.
+2. Extract **`RAIL-S Consist Editor.exe`** (and `README.txt`) into any folder on your PC (for example, `C:\RAIL-S\` or `D:\RAIL-S\`).
+3. Double-click **`RAIL-S Consist Editor.exe`** to launch.
+4. On the first launch, accept the Terms of Service and select your Open Rails / MSTS **`TRAINSET`** and **`CONSISTS`** folders (saved automatically in `config.json` next to the `.exe`).
+5. *(Optional)* Right-click the `.exe` and select **Send to → Desktop (create shortcut)** for quick access.
 
 > **Windows SmartScreen Note:** Because this is a free, independent utility packaged without a paid code-signing certificate, Windows Defender SmartScreen may display a *"Windows protected your PC"* popup on first launch. Click **More info** → **Run anyway**.
 
+> [!IMPORTANT]
 > **Important Note about `config.json`:** Your saved `TRAINSET` and `CONSISTS` folder paths are stored automatically in a `config.json` file next to `RAIL-S Consist Editor.exe`. If you move the `.exe` to a different folder—or update to a newer version—**move `config.json` along with it** to keep all your saved installations (otherwise you'll just need to re-select them on the next launch).
 
 ---
